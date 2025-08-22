@@ -238,8 +238,8 @@ public class AdvancedJMM_02_MultiCopyAtomic {
      */
 
     @JCStressTest
-    @Outcome(id = "1, 0, 1, 0", expect = ACCEPTABLE_INTERESTING, desc = "Whoa")
-    @Outcome(                   expect = ACCEPTABLE,             desc = "Boring")
+    @Outcome(id = "1, 0, 1, 0", expect = FORBIDDEN,  desc = "Whoa")
+    @Outcome(                   expect = ACCEPTABLE, desc = "Boring")
     @State
     public static class FullyFencedIRIWTest {
 
