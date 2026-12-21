@@ -23,9 +23,6 @@
 
 /*
  * JDK-8398834 - volatile getAndAdd with discarded return value must retain acquire.
- * On a build with a bug, C2 reduces it to staddal (without acquire), so 1,0 may be observed.
- * You must use volatile getAndAdd, not getAndAddAcquire:
- * The getAndAddAcquire method uses ldar+casl, and it doesn't go through the zr path at all, so this bug cannot be caught.
  */
 package org.openjdk.jcstress.tests.volatiles;
 
